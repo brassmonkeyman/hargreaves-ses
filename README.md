@@ -63,4 +63,3 @@ The workflow already contains the FTP upload to a live server, but it does nothi
 ## Still to confirm
 
 - The privacy policy has been updated from the old Data Protection Act 1998 wording to current UK law, in plain terms. Have it checked before going live.
-- Accreditation logos (CSCS, EUSR, IHEEM, SafeContractor) are shown as on the old site; confirm SES holds each.
