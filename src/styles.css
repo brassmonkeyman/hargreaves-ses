@@ -2,7 +2,7 @@
   /* SES Utilities colours. Layout and components come from the Coastline Safety
      Services design system (hargreaves-coastline/design-system); only these change. */
   --charcoal: #494f58;     /* group charcoal: headings, menu text, dark bands */
-  --brand: #d20006;        /* SES red, sampled from the SES Utility Solutions logo: card edges, ticks, underlines */
+  --brand: #d20006;        /* SES red, sampled from the SES Utilities logo: card edges, ticks, underlines */
   --brand-dark: #c00d17;   /* text-safe red: links and buttons (6.3:1 on white, white text 6.3:1) */
   --brand-deep: #8e0b12;   /* deep red: the dark end of the home banner gradient (white text 9.5:1) */
   --brand-light: #ffc7c4;  /* light red: buttons and focus rings on dark grounds (charcoal text 5.6:1) */

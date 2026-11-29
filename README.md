@@ -44,13 +44,13 @@ SES red, with the group's charcoal for text. Set once at the top of `src/styles.
 
 | Variable | Value | Use |
 | --- | --- | --- |
-| `--brand` | #d20006 | SES red, sampled from the SES Utility Solutions logo. Card edges, ticks, underlines |
+| `--brand` | #d20006 | SES red, sampled from the SES Utilities logo. Card edges, ticks, underlines |
 | `--brand-dark` | #c00d17 | Links and buttons (6.3:1 on white) |
 | `--brand-deep` | #8e0b12 | The dark end of the home banner |
 | `--brand-light` | #ffc7c4 | Buttons and focus rings on dark grounds |
 | `--charcoal` | #494f58 | Headings, menu, dark bands (shared with the group) |
 
-The logo is the SES Utility Solutions logo (red "SES" in a crosshair circle, "UTILITY SOLUTIONS" wordmark), shown 64px tall in the header (44px on phones). The favicon is the crosshair circle with "SES" on a white tile.
+The logo is the SES Utilities logo (red "SES" in a crosshair circle, "UTILITIES" wordmark), shown 64px tall in the header (44px on phones). The favicon is the crosshair circle with "SES" on a white tile.
 
 ## Previewing on your computer (optional)
 
