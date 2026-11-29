@@ -62,6 +62,4 @@ The workflow already contains the FTP upload to a live server, but it does nothi
 
 ## Still to confirm
 
-- The old site's service pages gave **01332 498138** as the number to call; this site uses the SES office number **0121 751 3103** throughout.
 - The privacy policy has been updated from the old Data Protection Act 1998 wording to current UK law, in plain terms. Have it checked before going live.
-- Accreditation logos (CSCS, EUSR, IHEEM, SafeContractor) are shown as on the old site; confirm SES holds each.
