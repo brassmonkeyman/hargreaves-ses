@@ -32,7 +32,7 @@
 
   // If the window is resized to desktop width, reset the menu.
   window.addEventListener('resize', function () {
-    if (window.innerWidth > 1060) setOpen(false);
+    if (window.innerWidth > 1100) setOpen(false);
   });
 
   setOpen(false);

@@ -33,7 +33,7 @@ To reject a change, close the pull request without merging.
 | `src/about-contact.html` | About and contact, with the enquiry form |
 | `src/privacy-policy.html` | Privacy policy (linked from the footer and the form) |
 | `src/styles.css` | All styling. The colours are at the top; everything else matches the design system |
-| `src/menu.js` | Phone and tablet menu (hamburger button, up to 1060px wide) |
+| `src/menu.js` | Phone and tablet menu (hamburger button, up to 1100px wide) |
 | `src/form.js`, `src/contact.php` | Contact form: sends without leaving the page; `contact.php` emails enquiries to info@sesutilities.co.uk (needs PHP on the server) |
 | `src/images/` | Logo, photos, accreditation logos and the group emblem |
 | `src/favicon.ico`, `src/icon-*.png`, `src/apple-touch-icon.png` | Browser tab and home-screen icons |
@@ -44,13 +44,13 @@ SES red, with the group's charcoal for text. Set once at the top of `src/styles.
 
 | Variable | Value | Use |
 | --- | --- | --- |
-| `--brand` | #ff030e | SES red from the logo. Accents only: card edges, ticks, underlines |
+| `--brand` | #d20006 | SES red, sampled from the SES Utility Solutions logo. Card edges, ticks, underlines |
 | `--brand-dark` | #c00d17 | Links and buttons (6.3:1 on white) |
 | `--brand-deep` | #8e0b12 | The dark end of the home banner |
 | `--brand-light` | #ffc7c4 | Buttons and focus rings on dark grounds |
 | `--charcoal` | #494f58 | Headings, menu, dark bands (shared with the group) |
 
-The logo is the blue "SES UTILITIES" badge from the Hargreaves Utility Group logo, kept blue.
+The logo is the SES Utility Solutions logo (red "SES" in a crosshair circle, "UTILITY SOLUTIONS" wordmark), shown 64px tall in the header (44px on phones). The favicon is the crosshair circle with "SES" on a white tile.
 
 ## Previewing on your computer (optional)
 
