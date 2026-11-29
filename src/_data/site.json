@@ -1,0 +1,38 @@
+{
+  "name": "SES Utilities",
+  "strapline": "Utility services for industrial, commercial, educational and healthcare premises.",
+  "phone": "0121 751 3103",
+  "phoneLink": "tel:01217513103",
+  "email": "info@sesutilities.co.uk",
+  "address": ["Colmore Row", "Birmingham, B3 2BS"],
+  "year": 2026,
+  "logo": "images/ses-logo.webp",
+  "logoWidth": 150,
+
+  "group": {
+    "text": "A Hargreaves Utility Group company",
+    "url": "https://hargreavesutilitygroup.co.uk/",
+    "logo": "images/hargreaves-utility-group.webp"
+  },
+
+  "nav": [
+    { "key": "home", "title": "Home", "url": "index.html" },
+    { "key": "hydrants", "title": "Fire Hydrants", "url": "fire-hydrant-testing.html" },
+    { "key": "leaks", "title": "Leak Detection", "url": "underground-leak-detection.html" },
+    { "key": "lightning", "title": "Lightning Conductors", "url": "lightning-conductor-testing.html" },
+    { "key": "thermal", "title": "Thermal Imaging", "url": "thermal-imaging.html" },
+    { "key": "drawing", "title": "Drawing Office", "url": "drawing-office.html" },
+    { "key": "about", "title": "About & Contact", "url": "about-contact.html" }
+  ],
+
+  "footerLinks": [
+    { "title": "Privacy Policy", "url": "privacy-policy.html" }
+  ],
+
+  "accreditations": [
+    { "name": "CSCS", "image": "images/accreditations/cscs.jpg", "width": 100, "height": 65 },
+    { "name": "EUSR", "image": "images/accreditations/eusr.jpg", "width": 100, "height": 65 },
+    { "name": "IHEEM", "image": "images/accreditations/iheem.jpg", "width": 100, "height": 65 },
+    { "name": "SafeContractor", "image": "images/accreditations/safecontractor.jpg", "width": 87, "height": 65 }
+  ]
+}

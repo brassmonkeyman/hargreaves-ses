@@ -1,0 +1,13 @@
+{
+  "name": "ses-utilities-site",
+  "private": true,
+  "type": "module",
+  "description": "SES Utilities website, built with Eleventy from the Coastline Safety Services design system",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
