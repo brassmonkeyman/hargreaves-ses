@@ -27,7 +27,8 @@
   ],
 
   "footerLinks": [
-    { "title": "Privacy Policy", "url": "privacy-policy.html" }
+    { "title": "Privacy Policy", "url": "privacy-policy.html" },
+    { "title": "Terms and Conditions", "url": "terms-and-conditions.html" }
   ],
 
   "accreditations": [

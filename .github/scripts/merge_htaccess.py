@@ -55,7 +55,7 @@ RewriteRule ^lightning-conductor-testing/?$ https://%{{HTTP_HOST}}/lightning-con
 RewriteRule ^thermographic-inspections/?$ https://%{{HTTP_HOST}}/thermal-imaging.html [L,R=301]
 RewriteRule ^privacy-policy/?$ https://%{{HTTP_HOST}}/privacy-policy.html [L,R=301]
 RewriteRule ^other-land-and-electrical-services/?$ https://%{{HTTP_HOST}}/ [L,R=301]
-RewriteRule ^terms-and-conditions/?$ https://%{{HTTP_HOST}}/ [L,R=301]
+RewriteRule ^terms-and-conditions/?$ https://%{{HTTP_HOST}}/terms-and-conditions.html [L,R=301]
 </IfModule>
 {END}
 """
