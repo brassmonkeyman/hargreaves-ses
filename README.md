@@ -2,7 +2,7 @@
 
 Website for SES Utilities: fire hydrant testing, underground leak detection, lightning conductor testing, thermal imaging and drawing office services for industrial, commercial, educational and healthcare premises. A Hargreaves Utility Group company.
 
-Built with [Eleventy](https://www.11ty.dev/) from the Coastline Safety Services design system (in the `hargreaves-coastline` repository, `design-system/`): the same layout, components and class names, with SES colours and content.
+Built with [Eleventy](https://www.11ty.dev/) from the Hargreaves Utility Group design system (in the `hargreaves-group` repository, `design-system/`): the same layout, components and class names, with SES colours and content.
 
 - Preview (GitHub Pages): https://brassmonkeyman.github.io/hargreaves-ses/
 - Live site: https://sesutilities.co.uk/ (not connected yet: see "Going live" below)

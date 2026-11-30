@@ -1,6 +1,6 @@
 :root {
-  /* SES Utilities colours. Layout and components come from the Coastline Safety
-     Services design system (hargreaves-coastline/design-system); only these change. */
+  /* SES Utilities colours. Layout and components come from the group design system
+     (hargreaves-group/design-system); only these change. */
   --charcoal: #494f58;     /* group charcoal: headings, menu text, dark bands */
   --brand: #d20006;        /* SES red, sampled from the SES Utilities logo: card edges, ticks, underlines */
   --brand-dark: #c00d17;   /* text-safe red: links and buttons (6.3:1 on white, white text 6.3:1) */
